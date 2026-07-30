@@ -245,6 +245,7 @@ class SessiyaQeydiyyati(models.Model):
     training = models.ForeignKey("Təlimlər", on_delete=models.CASCADE, related_name='registrations', help_text="Qeydiyyatın bağlı olduğu təlim")
     session = models.ForeignKey("Sessiyalar", on_delete=models.CASCADE, related_name='session_registrations', help_text="Qeydiyyatın bağlı olduğu sessiya")
     event_date = models.DateField(help_text="Sessiyanın tarixi", null=True, blank=True)
+    referral_code = models.CharField(max_length=50, blank=True, default="")
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 

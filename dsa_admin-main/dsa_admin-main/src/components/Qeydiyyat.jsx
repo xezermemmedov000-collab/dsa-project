@@ -14,6 +14,7 @@ const Qeydiyyat = () => {
     email: "",
     phone: "",
     event_date: "",
+    referral_code: "",
     training: "",
     session: "",
   });
@@ -115,6 +116,7 @@ const Qeydiyyat = () => {
       email: item.email || "",
       phone: item.phone || "",
       event_date: item.event_date || "",
+      referral_code: item.referral_code || "",
       training: item.training?.toString() || "",
       session: item.session?.toString() || "",
     });
@@ -151,6 +153,7 @@ const Qeydiyyat = () => {
         email: "",
         phone: "",
         event_date: "",
+        referral_code: "",
         training: "",
         session: "",
       });
@@ -167,6 +170,7 @@ const Qeydiyyat = () => {
       email: "",
       phone: "",
       event_date: "",
+      referral_code: "",
       training: "",
       session: "",
     });
@@ -196,6 +200,7 @@ const Qeydiyyat = () => {
         (item.email || "").toLowerCase().includes(searchLower) ||
         (item.phone || "").toLowerCase().includes(searchLower) ||
         (item.event_date || "").toLowerCase().includes(searchLower) ||
+        (item.referral_code || "").toLowerCase().includes(searchLower) ||
         getTrainingTitle(item.training).toLowerCase().includes(searchLower) ||
         getSessionInfo(item.session).toLowerCase().includes(searchLower)
       );
@@ -279,6 +284,7 @@ const Qeydiyyat = () => {
                         <th style={{ minWidth: "200px" }}>Email</th>
                         <th style={{ minWidth: "150px" }}>Telefon</th>
                         <th style={{ minWidth: "150px" }}>Tədbir Tarixi</th>
+                        <th style={{ minWidth: "150px" }}>Referral Kod</th>
                         <th style={{ minWidth: "200px" }}>Təlim</th>
                         <th style={{ minWidth: "150px" }}>Sessiya</th>
                         <th style={{ minWidth: "200px" }}>Yaradılma Tarixi</th>
@@ -293,6 +299,7 @@ const Qeydiyyat = () => {
                           <td className="text-truncate">{truncateText(item.email, 20)}</td>
                           <td className="text-truncate">{truncateText(item.phone, 20)}</td>
                           <td className="text-truncate">{truncateText(item.event_date, 20)}</td>
+                          <td className="text-truncate">{truncateText(item.referral_code, 20)}</td>
                           <td className="text-truncate">{truncateText(getTrainingTitle(item.training), 20)}</td>
                           <td className="text-truncate">{truncateText(getSessionInfo(item.session), 20)}</td>
                           <td className="text-truncate">{truncateText(new Date(item.created_at).toLocaleDateString("az-AZ"), 20)}</td>
@@ -486,6 +493,19 @@ const Qeydiyyat = () => {
                     value={formData.event_date}
                     onChange={handleInputChange}
                     required
+                    style={{ borderRadius: "8px", padding: "10px" }}
+                  />
+                </div>
+                <div className="mb-4">
+                  <label className="form-label fw-bold" style={{ color: "#444" }}>
+                    Referral Kod
+                  </label>
+                  <input
+                    type="text"
+                    className="form-control"
+                    name="referral_code"
+                    value={formData.referral_code}
+                    onChange={handleInputChange}
                     style={{ borderRadius: "8px", padding: "10px" }}
                   />
                 </div>

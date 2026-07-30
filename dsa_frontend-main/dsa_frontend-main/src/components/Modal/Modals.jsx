@@ -16,6 +16,7 @@ const Modals = ({ setOpenModals, session }) => {
     email: "",
     phone: "",
     event_date: "",
+    referral_code: "",
   });
 
   const closeModal = (event) => {
@@ -76,6 +77,7 @@ const Modals = ({ setOpenModals, session }) => {
       email: formData.email,
       phone: formData.phone,
       event_date: formattedDate,
+      referral_code: formData.referral_code,
       training: session.id,
       session: selectedSession.id,
     };
@@ -100,6 +102,7 @@ const Modals = ({ setOpenModals, session }) => {
           email: "",
           phone: "",
           event_date: "",
+          referral_code: "",
         });
         setOpenModals(false);
       } else {
@@ -117,6 +120,7 @@ const Modals = ({ setOpenModals, session }) => {
         email: "",
         phone: "",
         event_date: "",
+        referral_code: "",
       });
     } finally {
       setIsSubmitting(false);
@@ -241,6 +245,19 @@ const Modals = ({ setOpenModals, session }) => {
                 </option>
               ))}
             </select>
+          </div>
+
+          <div className="flex flex-col my-4">
+            <label className="text-[#a9a9a9] text-[14px] font-[600] mb-2">
+              Referral kod
+            </label>
+            <input
+              name="referral_code"
+              value={formData.referral_code}
+              onChange={handleChange}
+              type="text"
+              className="border border-[#a9a9a9] py-1 pl-2 rounded-[3px] outline-none"
+            />
           </div>
 
           <div className="mx-auto w-1/5 px-4 py-3 sm:flex sm:flex-row-reverse sm:px-6">

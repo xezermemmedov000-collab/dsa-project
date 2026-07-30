@@ -127,7 +127,7 @@ class MətinlərSerializer(serializers.ModelSerializer):
 class SessiyaQeydiyyatiSerializer(serializers.ModelSerializer):
     class Meta:
         model = SessiyaQeydiyyati
-        fields = ['id', 'full_name', 'email', 'phone', 'training', 'session', 'event_date', 'created_at', 'updated_at']
+        fields = ['id', 'full_name', 'email', 'phone', 'training', 'session', 'event_date', 'referral_code', 'created_at', 'updated_at']
 
 class CertificateSerializer(serializers.ModelSerializer):
     image = serializers.ImageField(use_url=True)
