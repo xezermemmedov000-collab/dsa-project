@@ -1,0 +1,151 @@
+.container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+  transition: all 0.3s ease-in;
+}
+
+.certificate__check {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: 100px;
+}
+
+.certificate__check__image {
+  width: 100%;
+  transition: all 0.4s ease-in-out;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+  transition: all 0.4s ease-in-out;
+}
+
+.col-sm-6,
+.col-md-5,
+.col-12 {
+  transition: all 0.4s ease-in-out;
+}
+
+.col-12 {
+  -webkit-box-flex: 0;
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.certificate__check-title {
+  color: #1ac2cc;
+  font-size: 25px;
+  padding-bottom: 15px;
+  font-weight: 400;
+}
+
+.certificate__check-input {
+  position: relative;
+}
+
+.certificate__check-input-line {
+  position: absolute;
+  left: 0;
+  height: 34px;
+  background-color: #1ac2cc;
+  width: 3px;
+}
+
+.certificate__check-input-field {
+  width: 100%;
+  border: none;
+  padding: 5px 10px 5px 15px;
+  color: #999999;
+  font-weight: 300;
+  margin-bottom: 20px;
+  height: 34px;
+  outline: none;
+  background-color: white;
+}
+
+.certificate__check-submit {
+  background-color: #1ac2cc;
+  text-transform: uppercase;
+  border-radius: 50px;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 16px;
+  letter-spacing: 3px;
+}
+
+.certificate__check-submit:hover {
+  background-color: darken(#1ac2cc, 5%);
+}
+
+@media (max-width: 992px) {
+  .certificate__check {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .certificate__check-title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .certificate__check-submit {
+    padding: 10px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .certificate-container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 992px) {
+  .certificate-container {
+    max-width: 960px;
+  }
+}
+@media (min-width: 768px) {
+  .certificate-container {
+    max-width: 720px;
+  }
+}
+@media (min-width: 576px) {
+  .certificate-container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .col-md-5 {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 41.666667%;
+    flex: 0 0 41.666667%;
+    max-width: 41.666667%;
+  }
+}
+
+@media (min-width: 576px) {
+  .col-sm-6 {
+    -webkit-box-flex: 0;
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 576px) {
+  .certificate__check__image {
+    width: 60%;
+    margin-bottom: 30px;
+  }
+}

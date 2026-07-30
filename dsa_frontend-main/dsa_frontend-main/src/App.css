@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: "Montserrat", sans-serif !important;
+  letter-spacing: 0.5px;
+}
+
+.contanierr {
+  max-width: 1110px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/*  navbar  */
+.bgColor {
+  background-image: linear-gradient(45deg, #1b1136, #e0195b);
+  color: #1b1136;
+}
+#main {
+  background-image: url("../src/assets/png/main-bg.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  position: relative;
+}
+.nav {
+  background-color: transparent;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 99;
+  color: #fff;
+}
+
+.practic__table {
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 12px 10px;
+  height: fit-content;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.scrolled {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-color: #fff;
+  color: #000000;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.4);
+  animation: slideDown 1s ease;
+  animation-fill-mode: forwards;
+  z-index: 99;
+}
+
+.active {
+  background-color: #fccd00;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 20px;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-150px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+@keyframes circlewave {
+  0% {
+    box-shadow: 0px 0px 1px 8px rgb(255, 203, 5, 1);
+  }
+  50% {
+    box-shadow: 0px 0px 1px 12px rgba(255, 203, 5, 0.5);
+    background-color: #e83e8c;
+  }
+  100% {
+    box-shadow: 0px 0px 1px 16px rgba(255, 203, 5, 0.1);
+    background-color: #dc3545;
+  }
+}
+
+.sidebar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 123;
+  color: #000000;
+  animation-name: sidebar;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+.close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 123;
+  color: #000000;
+  animation-name: closesidebar;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+@keyframes sidebar {
+  from {
+    transform: translateX(200px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes closesidebar {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(200px);
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

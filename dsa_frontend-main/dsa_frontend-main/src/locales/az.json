@@ -1,0 +1,193 @@
+{
+  "download_program": "PROQRAMI YÜKLƏ",
+  "apply_now": "MÜRACİƏT ET",
+  "bootcamp_title": "12 Həftədə",
+  "data_analytics_time": "6 Həftədə",
+  "bootcamp_title_me": "8 Həftədə",
+  "bootcamp_subtitle": "Data Scientist Olmaq?",
+  "bootcamp_name": "Data Science Academy",
+  "bootcamp_type": "Bootcamp",
+  "bootcamp_start_date": "1 Fevral 2025",
+  "bootcamp_description": "Ən müasir tədris proqramı, real biznes layihələri və fərdi karyera dəstəyi əsasında bizimlə mümkündür!",
+  "overview": "İcmal",
+  "overviewtext1": "Data Science Academy intensiv və praktiki yönümlü Data Elmi üzrə Bootcamplar təqdim edir. Ənənəvi Data Science proqramı ilə yanaşı, Data Analytics, Machine Learning, Deep Learning, Artificial Intelligence, Data Engineering, Cloud Computing, AI Infrastructure, AI Product Development Bootcampları və Data Science for Managers təlimi təklif olunur.",
+  "overviewtext2": "Proqramlarda Data Analitikası, Machine Learning, Deep Learning, Data Engineering, DWH Modellıng, DataOps, DevOps, MLOps, ETL, Big Data, NLP, Computer Vision və Proqramlaşdırma mövzuları Collibra, Informatica, OpenMetadata, Docker, Azure DevOps, Airflow, AWS, Azure Synapse, Snowflake, Kibana, Grafana, Sagemaker, FastAPI, LLMs, Kubernetes, R, Python, SQL, Spark, Hadoop, Tableau, Power BI, Excel, JavaScrıpt, React və Django kimi geniş istifadə olunan alətlərlə öyrədilir.",
+  "overviewtext3": "İştirakçılar real layihələr üzərində işləyərək praktiki bacarıqlar qazanır, GitHub-da Data Science portfoliolarını formalaşdırır və mentor dəstəyi ilə real biznes problemlərinə həll tapırlar.",
+  "overviewtext4": "Bootcamp sonunda imtahan nəticələrinə əsasən müvafiq səviyyəli sertifikat təqdim olunur, həmçinin məzunlar karyera dəstəyi və CV–Vakansiya* bazasına çıxış əldə edirlər.",
+  "overview_text": "Data Science Academy intensiv və praktiki yönümlü müxtəli Data Elmi üzrə Bootcamplar təqdim edir. Ənənəvi Data Science Bootcamp proqramımızla yanaşı artıq Data Analytics Bootcamp, Machine Learning Bootcamp, Data Engineering Bootcamp, AI Product Development Bootcamp və Data Science for Managers təlim proqramlarını da təklif edirik. Siz bu proqramlarda Data Analitikası, Vizuallaşdırma, Statistika, Diaqnostik Analitika, Proqnozlaşdırma, Machine Learning, Deep Learning, Süni intellekt,  Süni intellekt həllərinin ideyadan məhsula çevrilməsi,  API inteqrasiyaları,Data Engineering,  ETL prosesləri, Data Warehousing, Big Data, Proqramlaşdırma, Süni İntellekt Agentlərinin Yaradılması, Data Governance, Data Etikası, Databaza Proqramlaşdırması, Natural Language Processing, Computer Vision, Transformers, LLMS, Frontend və Backend  metodologiyalarını R, Python,  MS SQL, Oracle SQL, T-SQL, PL-SQL, PostgreSQL, MySQL, Spark,  Kafka Spark SQL, Spark MLlib, AWS, Hadoop, Mongo DB, MapReduce, Hive, Tenserflow, Tableau, SPSS Statistics, SPSS Modeler   Excel, Power BI, Tableau,  HTML, CSS,  Javascript, Tailwind, React, Django, FastAPI, AWS, Hadoop, Spark, Pig, Hive, Yarn  və digər çox istifadə olunan vasitələrlə öyrənəcəksiniz. Vaxtınızın böyük hissəsində real layihələrlə işləyərək biliklərinizi tətbiq edəcək və proqram sonunda GitHub platformasında Data üzrə Portfolionuzu yaradacaqsınız. Şəxsi mentorlarınızla işləyərkən real biznes problemləri və data elminin istənilən sahəsi ilə əlaqəli suallarınıza cavab tapmaq imkanınız olacaq. Bootcamp müddətində peşəkar Data mütəxəssislərindən ibarət olan Data Science cəmiyyətimizə qoşularaq Data Science Spacedə həyata keçirilən müxtəlif networking tədbirlərinə qoşulacaqsınız. Bootcamp sonunda imtahan nəticələrinə əsasasən Participant, Data Analyst, Junior Data Scientist, Data Scientist, Data Engineer, Machine learning engineer, AI Engineer, NLP Engineer, Computer Vision Engineer, N8N Developer,   Associate Data Scientist, Data Science Manager sertifikatlarından biri təqdim olunacaq. Bununla yanaşı, individual karyera xidməti və CV- Vakansiya* bazamıza giriş əldə edəcəksiniz.",
+  "overview_sub_text": "*Akademiyamız bir çox nüfuzlu yerli və qlobal şirkətlərə əməkdaşlıq əsasında data və analitika mütəxəssisləri təmin edir.",
+  "requirements": "Ön bilik tələbi",
+  "requirements_description": "Orta səviyyə ingilis dili, analitika və data elminə həvəs, təhlil bacarığı",
+  "extra_requirements": "*İlkin proqramlaşdırma və təməl statistika biliklərinin olması üstünlükdür. ",
+  "secondary_requirements": "*Uyğun tədris proqramının seçilməsi üçün telefonda ilkin qiymətləndirmə edilir. Sonra konsultasiya təyin olunur.",
+  "duration": "Tədris Müddəti",
+  "duration_description": "Data Science, Süni İntellekt və AI Infrastructure Bootcamplarının hər biri 3 ay, həftədə 4 dəfə, ümumi həftəlik 16 saat, digər bootcampların hər biri: 6 həftə, həftədə 4 dəfə, ümumi həftəlik 16 saat davam edir",
+  "location": "Məkan",
+  "location_description": "Bakı ş, Af City, 55 Rashid Behbudov St, Baku 1073 / Af City 11 ci mərtəbə",
+  "program_advantages": "Proqramın üstünlükləri",
+  "data_science_bootcamp": "Bootcamplar",
+  "data_science_bootcamp_desc": "Data Science Academy sizə intensiv olaraq təşkil olunmuş Süni İntellekt, Data Mühəndisliyi, Data elmi, DataOps və Cloud Computing Bootcamplarından ibarət 864 saatlıq proqramlar təklif edir. Əlavə olaraq rəhbərlər üçün 28 saatlıq Data Science for Managers təlimi təklif olunur.",
+  "training_program": "Təlim Proqramı",
+  "training_program_desc": "Collibra, Informatica, OpenMetadata, Docker, Azure DevOps, Airflow, AWS, Azure Synapse, Snowflake, Kibana, Grafana, Sagemaker, FastAPI, LLMs, Kubernetes, R, Python, SQL, Spark, Hadoop, Tableau, Power BI, Excel, JavaScrıpt, React, Django  və digər çox istifadə olunan proqramları birgə tədris edən yeganə proqram.",
+  "mentor_selection": "Mentor seçim prosesi",
+  "mentor_selection_desc": "Bootcamp müddətində tədris vaxtlarınızdan əlavə şəxsi mentorunuz ilə görüşərək bütün suallarınıza cavab tapın.",
+  "projects": "Layihələrimiz",
+  "projects_desc": "Capstone layihələri və ya hazır Süni İntellekt və Data Analitika əsaslı veb saytlar hazırlaya biləcəyiniz  bilik və bacarıqlarınızı göstərən şəxsi Data Science GitHub portfolionuzu yaradın.",
+  "career_support": "Karyera Dəstəyi",
+  "career_support_desc": "Birə-bir karyera dəstəyi əsasında CV və Linkedin profilinizi dizayn etmək, sınaq müsahibələrlə müsahibədə necə davranmalı olduğunuzu öyrənmək və ekskluziv olaraq əməkdaşlıq etdiyimiz şirkətlərdə işləmək imkanı əldə edin.",
+  "community": "Cəmiyyət",
+  "community_desc": "Peşəkar Data elmi, analitika və süni intellekt mühəndislərindən  ibarət olan Data Science cəmiyyətimizə qoşularaq Data Science Spacedə həyata keçirilən müxtəlif networking tədbirlərinə qoşulun.",
+  "customer_title": "Əməkdaşlıq etdiyimiz şirkətlər",
+  "training_info": "Porsche, Amazon, Accenture, McKinsey, Scalefree, Proxify, Fusion Solution, Dinemates, Paşa Holding, Azərconnect, Elektron Hökumətin İnkişafı Mərkəzi, 4 SİM, Azərbaycan Yerüstü Nəqliyyat Agentliyi, Paşa Bank, Bakcell, Beynəlxalq Bank və Access Bank,  kimi iri qurumlarda çalışan mütəxəssislərimiz tərəfindən seçilmiş kitablar, real biznes, analitika keyzləri və QSS Analytics şirkətinin icra etdiyi Data Analitika və Süni İntellekt layihələri əsasında yaradılmışdır. ",
+  "training_info2": "Proqram dünya bazarındakı trendlər, biznesin tələbləri və innovasiyalar nəzərə alınaraq müntəzəm yenilənir. Bu proqram  Data Analitikası, Vizuallaşdırma, Statistika, Diaqnostik Analitika, Proqnozlaşdırma, Machine Learning, Deep Learning, Süni intellekt,  Süni intellekt həllərinin ideyadan məhsula çevrilməsi,  API inteqrasiyaları,Data Engineering,  ETL prosesləri, Data Warehousing, Big Data, Proqramlaşdırma, Süni İntellekt Agentlərinin Yaradılması, Data Governance, Data Etikası, Databaza Proqramlaşdırması, Natural Language Processing, Computer Vision, Transformers, LLMS, Frontend və Backend metodologiyalarını  R, Python,  MS SQL, Oracle SQL, T-SQL, PL-SQL, PostgreSQL, MySQL, Spark, Kafka Spark SQL, Spark MLlib, AWS, Hadoop, Mongo DB, MapReduce, Hive, Tenserflow, Tableau, SPSS Statistics, SPSS Modeler   Excel, Power BI, Tableau,  HTML, CSS,  Javascript, Tailwind, React, Django, FastAPI, AWS, Hadoop, Pig, Hive və Yarn öyrədilməsi daxil olmaqla 508 saatlıq tədris məzmununu əhatə edəcəkdir.",
+  "training_download": "PROGRAMI YÜKLƏ",
+  "training_process_title": "Proses necə işləyir?",
+  "training_step_1": "İlkin Konsultasiya",
+  "training_step_1_desc": "Tədrisə başlamazdan əvvəl təhsil və təcrübəniz qiymətləndirilib sizə uyğun təlim proqramına yönləndiriləcəksiniz.",
+  "training_step_2": "Bootcamplar",
+  "training_step_2_desc": "Süni İntellekt, Data Mühəndisliyi, Data elmi, DataOps və Cloud Computing mövzularını dünyanın ən geniş tədris proqramı ilə öyrənəcəksiniz.",
+  "training_step_3": "Tətbiq",
+  "training_step_3_desc": "Şəxsi mentorunuz ilə bərabər    real layihələr üzərində çalışaraq öyrəndiyiniz bilikləri tətbiq edəcəksiniz.",
+  "training_step_4": "Karyera",
+  "training_step_4_desc": "Peşakar data və HR mütəxəssisləri ilə görüşüb birə-bir müzakirələr aparacaq və CV-Vakansiya bazasına giriş əldə edəcəksiniz.",
+  "training_step_5": "Təbriklər!",
+  "training_step_5_desc": "Dünya yeni Data Scientist qazandı.",
+  "trainers": "Təlimçilərimiz",
+
+  "nav": {
+    "main": "Əsas",
+    "customer": "Müştərilər",
+    "training": "Təlim Proqramı",
+    "team": "Komandamız",
+    "faq": "FAQ",
+    "contact": "Əlaqə",
+    "trainings": "Təlimlər"
+  },
+
+  "graduates": {
+    "title": "Məzunlarımız",
+    "workplace_title": "Məzunlarımız burada çalışır",
+    "positions": {
+      "remote_data_scientist": "Uzaqdan Data Alimi",
+      "data_analyst": "Data Analitiki",
+      "senior_data_scientist": "Baş Data Alimi",
+      "head_of_analysis": "Analiz və Statistika Bölməsinin Rəhbəri",
+      "business_analyst": "Biznes Analitiki",
+      "data_scientist": "Data Alimi",
+      "lead_data_scientist": "Baş Data Alimi"
+    }
+  },
+
+  "teachers": {
+    "title": "Təlimçilərimiz"
+  },
+
+  "teacher": {
+    "etibar": {
+      "name": "Etibar Hüseynli",
+      "position": "Chief Data Scientist",
+      "workplace": "QSS Analytics",
+      "desc": "Etibar Hüseynli data sahəsində professional olaraq 8 ildən artıq iş təcrübəsinə sahibdir. Hal-hazırda Digital Umbrella şirkətində Data Analytics və Reporting şöbəsinin rəhbəri vəzifəsində çalışır."
+    },
+    "minure": {
+      "name": "Minurə Hüseynli",
+      "position": "Head of Data Analytics and Reporting",
+      "workplace": "Digital Umbrella",
+      "desc": "Minurə Hüseynli data sahəsində professional olaraq 8 ildən artıq iş təcrübəsinə sahibdir. Fərqli sektorlar üzrə bir çox yerli və beynəlxalq data science layihələrində məsləhətçi olaraq çalışmışdır."
+    },
+    "behruz": {
+      "name": "Bəhruz Qasımov",
+      "position": "Məlumatların keyfiyyəti üzrə ekspert",
+      "workplace": "Pasha Bank",
+      "desc": "Bəhruz Qasımov hal-hazırda 'Paşa Bank'da 'Məlumatların keyfiyyəti və təminatının idarə edilməsi' üzrə baş mütəxəssis olaraq çalışır."
+    },
+    "emil": {
+      "name": "Emil Mirzəyev",
+      "position": "Süni intellekt və Strateji Qərarqəbuletmə Tədqiqatçısı",
+      "workplace": "University College London",
+      "desc": "Dr. Emil Mirzəyev İqtisadiyyat və Biznes Administrasiyası üzrə ikili fəlsəfə elmləri doktoru (PhD) dərəcəsinə sahibdir."
+    },
+    "turgut": {
+      "name": "Turqut Abdullayev",
+      "position": "Data Scientist",
+      "workplace": "University College London",
+      "desc": "Turqut Abdullayev süni intellekt sahəsində araşdırmalar aparır və data analitikası üzrə geniş təcrübəyə sahibdir."
+    },
+    "ehmed": {
+      "name": "Əhməd Əhmədov",
+      "position": "Senior Data Scientist",
+      "workplace": "University College London",
+      "desc": "Əhməd Əhmədov data analitikası və maşın öyrənməsi sahəsində 10 ildən artıq təcrübəyə malikdir."
+    },
+    "celal": {
+      "name": "Cəlal Rəhmanov",
+      "position": "Data Elmi üzrə Ekspert",
+      "workplace": "Kapital Bank",
+      "desc": "Cəlal Rəhmanov Kapital Bank-da məlumat elmi sahəsində çalışır."
+    },
+    "sebnur": {
+      "name": "Şəbnur Pənahlı",
+      "position": "Business Analyst",
+      "workplace": "Kapital Bank",
+      "desc": "Şəbnur Pənahlı biznes analitikası üzrə təcrübəli mütəxəssisdir."
+    }
+  },
+
+  "faq": {
+    "title": "Tez-tez verilən suallar"
+  },
+
+  "contact": {
+    "title": "Əlaqə",
+    "name": "Ad",
+    "surname": "Soyad",
+    "email": "Email",
+    "phone": "Əlaqə nömrəsi",
+    "service": "Sizə hansı sahədə kömək edə bilərik?",
+    "message": "Mesaj",
+    "send": "Göndər",
+    "success": "Uğurla göndərildi!",
+    "error": "Xəta baş verdi!",
+    "services": {
+      "data_science": "Data Science Bootcamp",
+      "spss": "SPSS Modeler Bootcamp",
+      "credit_risk": "Kredit-Risk Analitikası",
+      "corporate_training": "Korporativ Təlimlər",
+      "data_employee": "Data ilə əlaqəli işçi axtarırsınız",
+      "paid_project": "Ödənişli proyekt köməyi",
+      "free_project": "Ödənişsiz proyekt köməyi"
+    }
+  },
+
+  "errors": {
+    "name": "Ad boş ola bilməz.",
+    "surname": "Soyad boş ola bilməz.",
+    "email": "Email boş ola bilməz.",
+    "email_invalid": "Düzgün bir email daxil edin.",
+    "phone": "Telefon nömrəsi boş ola bilməz.",
+    "phone_invalid": "Telefon nömrəsi minimum 10 rəqəm olmalıdır.",
+    "service": "Xidmət seçilməlidir.",
+    "message": "Mesaj boş ola bilməz.",
+    "message_short": "Mesaj minimum 10 simvol olmalıdır."
+  },
+
+  "toast": {
+    "success": "Uğurla göndərildi!",
+    "error": "Xəta baş verdi!",
+    "invalid": "Email formatı düzgün deyil!"
+  },
+
+  "form": {
+    "title": "Müraciət",
+    "submit": "Göndər"
+  },
+
+  "footer": {
+    "subscribePlaceholder": "Email daxil edin",
+    "subscribeButton": "Abone ol",
+    "contactPhone": "Əlaqə",
+    "contactEmail": "Poçt Ünvanı",
+    "contactAddress": "Ünvan",
+    "rightsReserved": "Bütün hüquqlar qorunur."
+  }
+}

@@ -1,0 +1,85 @@
+.certificate {
+  padding-top: 9rem;
+  color: #1a1135;
+  min-height: 100%;
+}
+
+.certificate__success {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding-right: 50px;
+}
+
+.certificate__success-icon {
+  text-align: center;
+}
+
+.certificate__success-info {
+  margin: 0;
+  padding-top: 30px;
+  font-weight: 400;
+  font-size: 36px;
+}
+
+.certificate__success-download {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.certificate__image {
+  width: 100%;
+  min-height: 300px;
+}
+
+.certificate__success-download-btn {
+  background-color: #1ac2cc;
+  text-transform: uppercase;
+  border-radius: 50px;
+  color: white;
+  padding: 15px;
+  font-size: 16px;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.certificate__success-download-btn svg {
+  margin-right: 15px;
+}
+
+.certificate__success-download-btn:hover {
+  background-color: darken(#1ac2cc, 5%);
+  color: white;
+}
+
+@media (max-width: 992px) {
+  .certificate__success {
+    padding-right: 0;
+  }
+  .certificate__success-info {
+    font-size: 22px;
+    padding-top: 15px;
+    padding-bottom: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .certificate__image {
+    width: 60%;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .certificate__success-download-btn {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/img/favicon.png" />
+    <meta
+      name="description"
+      content="Data Science Academy - Süni intellekt və data elmi sahəsində təlimlər"
+    />
+    <title>Data Science Academy</title>
+    <link href="/dist/styles.css" rel="stylesheet" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-G6GJX5SQ7J"
+    ></script>
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "347737425851755");
+      fbq("track", "PageView");
+    </script>
+    <!-- End Meta Pixel Code -->
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-G6GJX5SQ7J");
+    </script>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f8f9fa;
+      }
+
+      #chatbot-button {
+        position: fixed !important;
+        bottom: 20px !important;
+        right: 20px !important;
+        width: 50px !important;
+        height: 50px !important;
+        background: #28aaa8 !important;
+        border-radius: 50% !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        box-shadow: 0 3px 10px rgba(0, 123, 255, 0.3) !important;
+        z-index: 1000 !important;
+        transition: transform 0.3s ease, background 0.3s ease !important;
+        cursor: pointer !important;
+      }
+
+      #chatbot-button:hover {
+        transform: scale(1.1) !important;
+        background: #e2195b !important;
+      }
+
+      /* Chatbot pəncərəsi */
+      #chatbot-widget {
+        position: fixed !important;
+        bottom: 10px !important;
+        right: 10px !important;
+        width: 320px !important;
+        height: 500px !important;
+        background-color: #ffffff !important;
+        border-radius: 12px !important;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+        z-index: 1000 !important;
+        overflow: hidden !important;
+        display: none;
+        transition: all 0.3s ease !important;
+        max-width: 95% !important;
+      }
+
+      /* Chatbot başlığı */
+      #chatbot-header {
+        background: linear-gradient(135deg, #3891d5, #28aaa8) !important;
+        color: white !important;
+        padding: 12px !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        border-top-left-radius: 12px !important;
+        border-top-right-radius: 12px !important;
+      }
+
+      .chatbot-title {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 1px !important;
+      }
+
+      .chatbot-title span {
+        font-size: 16px !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.5px !important;
+      }
+
+      .chatbot-title p {
+        font-size: 11px !important;
+        margin: 0 !important;
+        opacity: 0.9 !important;
+      }
+
+      /* Mesajlar bölməsi */
+      #chatbot-messages {
+        flex: 1 !important;
+        overflow-y: auto !important;
+        padding: 15px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px !important;
+        background: #f8f9fa !important;
+      }
+
+      /* Mesaj qutuları */
+      .message-content {
+        background: #eeeeee !important;
+        color: #333 !important;
+        padding: 10px 12px !important;
+        border-radius: 12px !important;
+        border-top-left-radius: 4px !important;
+        line-height: 1.4 !important;
+        font-size: 13px !important;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+        word-break: break-word !important;
+      }
+
+      .message.user .message-content {
+        background-color: #eeeeee;
+        color: #000000 !important;
+        border-radius: 12px !important;
+        border-top-right-radius: 4px !important;
+      }
+
+      /* Giriş sahəsi */
+      #chatbot-input-container {
+        border-top: 1px solid #eaeaea !important;
+        padding: 12px !important;
+        background: #fff !important;
+        box-sizing: border-box !important;
+      }
+
+      #chatbot-input {
+        width: 100% !important;
+        resize: none !important;
+        border: 1px solid #e0e0e0 !important;
+        border-radius: 18px !important;
+        padding: 8px 14px !important;
+        outline: none !important;
+        font-size: 13px !important;
+        background: #f8f9fa !important;
+        transition: border-color 0.2s ease !important;
+        box-sizing: border-box !important;
+      }
+
+      #chatbot-input:focus {
+        border-color: #00a1ff !important;
+      }
+
+      #chatbot-send {
+        position: absolute !important;
+        bottom: 2px !important;
+        background: #28aaa8 !important;
+        border: none !important;
+        border-radius: 50% !important;
+        width: 32px !important;
+        height: 32px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        cursor: pointer !important;
+        transition: 0.5s ease !important;
+      }
+
+      #chatbot-send:hover {
+        background: #e2195b !important;
+      }
+
+      /* Mobil uyğunlaşma */
+      @media (max-width: 480px) {
+        #chatbot-widget {
+          width: 90% !important;
+          right: 5% !important;
+          left: 5% !important;
+          bottom: 70px !important;
+          height: 450px !important;
+        }
+
+        #chatbot-button {
+          width: 45px !important;
+          height: 45px !important;
+          bottom: 15px !important;
+          right: 15px !important;
+        }
+      }
+
+      /* Avatar stilləri */
+      .message-avatar {
+        width: 28px !important;
+        height: 28px !important;
+        border-radius: 50% !important;
+        overflow: hidden !important;
+        margin-right: 8px !important;
+        flex-shrink: 0 !important;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+      }
+
+      .message-avatar img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+      }
+
+      /* Mesaj vaxtı */
+      .message-time {
+        font-size: 10px !important;
+        color: #999 !important;
+        margin-top: 3px !important;
+        text-align: right !important;
+      }
+
+      /* Sürətli cavab düymələri */
+      .quick-replies {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+        margin-top: 10px !important;
+      }
+
+      .quick-reply-btn {
+        background: #28aaa8 !important;
+        color: white !important;
+        border: none !important;
+        padding: 8px 12px !important;
+        border-radius: 15px !important;
+        cursor: pointer !important;
+        font-size: 12px !important;
+        transition: background 0.3s ease !important;
+        text-align: left !important;
+      }
+
+      .quick-reply-btn:hover {
+        background: #e2195b !important;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      <img
+        height="1"
+        width="1"
+        style="display:none"
+        src="https://www.facebook.com/tr?id=347737425851755&ev=PageView&noscript=1"
+      />
+    </noscript>
+    <div id="root" class="bg-[#f1f2f2]"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- <script src="https://dsa-chatbot-production-549e.up.railway.app/static/chatbot/js/chatbot.js"></script> -->
+  </body>
+</html>

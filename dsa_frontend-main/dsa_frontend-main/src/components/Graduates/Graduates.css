@@ -1,0 +1,85 @@
+.graduates__title {
+  text-align: center;
+  margin-bottom: 40px; 
+}
+
+.graduates__title h2 {
+  font-weight: 300;
+  color: #212331;
+  
+}
+
+.graduates__img img {
+  border-radius: 50%;
+  transition: border 0.3s ease, border-radius 0.3s ease;
+  border: 5px solid transparent;
+  box-sizing: border-box;
+}
+
+.graduate:hover {
+  cursor: pointer;
+  color: #862359;
+}
+
+.graduate:hover .graduates__img img {
+  border: 5px solid #862359;
+}
+
+.graduate__info h3 {
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #1b1136;
+}
+
+.graduate__info h5 {
+  font-size: 14px;
+  font-weight: 300;
+  margin-bottom:10px;
+  color: #1b1136;
+}
+
+.graduate__info h5 span {
+  font-weight: bold;
+  color: #1b1136;
+}
+
+.swiper-slide {
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+.workplace__title {
+  text-align: center;
+  text-wrap: nowrap;
+}
+
+.workplace__title h2 {
+  font-weight: 300;
+  color: #212331;
+}
+
+.workplace__list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.workplace__list .workplace {
+  padding: 30px;
+  max-width: 270px;
+  width: 100%;
+}
+
+
+@media screen and (max-width: 480px) {
+ 
+  .graduates__img img {
+    width: 70%;
+    margin: auto;
+  }
+  
+}
+

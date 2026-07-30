@@ -1,0 +1,157 @@
+
+
+.sidebarScroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.35) transparent;
+  overscroll-behavior: contain;
+  touch-action: none;
+  max-height: 80vh;
+  min-height: 300px;
+}
+
+.sidebarScroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebarScroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebarScroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+}
+
+.sidebarScroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-height: 768px) {
+  .sidebarScroll {
+    max-height: 70vh;
+    min-height: 250px;
+  }
+}
+
+@media (max-height: 600px) {
+  .sidebarScroll {
+    max-height: 60vh;
+    min-height: 200px;
+  }
+}
+
+@media (max-height: 670px) {
+  .sidebarScroll {
+    max-height: 65vh;
+    min-height: 220px;
+  }
+}
+
+@media (max-height: 600px) {
+  .sidebarScroll {
+    max-height: 60vh;
+    min-height: 200px;
+  }
+}
+
+@media (max-height: 480px) {
+  .sidebarScroll {
+    max-height: 50vh;
+    min-height: 150px;
+  }
+}
+
+/* Responsive styles for main content when height is below 670px */
+@media (max-height: 670px) {
+  .mainContent {
+    transform: scale(0.9);
+    transform-origin: center;
+  }
+  
+  .mainTitle {
+    font-size: clamp(2.5rem, 4vw, 3.5rem) !important;
+    line-height: 1.1;
+  }
+  
+  .mainHeading {
+    font-size: clamp(1.8rem, 3vw, 2.5rem) !important;
+    line-height: 1.2;
+  }
+  
+  .infoBox {
+    width: 90% !important;
+    max-width: 480px !important;
+    height: 180px !important;
+    padding: 1rem !important;
+  }
+  
+  .infoBoxTitle {
+    font-size: clamp(0.8rem, 1.5vw, 1.2rem) !important;
+  }
+  
+  .infoBoxSubtitle {
+    font-size: clamp(1.2rem, 2.5vw, 2rem) !important;
+  }
+  
+  .infoBoxDate {
+    font-size: clamp(0.9rem, 1.8vw, 1.4rem) !important;
+  }
+  
+  .description {
+    font-size: clamp(0.7rem, 1.2vw, 1rem) !important;
+    line-height: 1.4;
+  }
+  
+  .buttonGroup {
+    gap: 0.75rem !important;
+  }
+  
+  .button {
+    padding: 0.5rem 1rem !important;
+    font-size: clamp(0.7rem, 1.2vw, 0.9rem) !important;
+    min-width: 120px !important;
+  }
+}
+
+@media (max-height: 600px) {
+  .mainContent {
+    transform: scale(0.85);
+  }
+  
+  .infoBox {
+    height: 160px !important;
+    padding: 0.8rem !important;
+  }
+}
+
+@media (max-height: 500px) {
+  .mainContent {
+    transform: scale(0.8);
+  }
+  
+  .infoBox {
+    height: 140px !important;
+    padding: 0.6rem !important;
+  }
+}
+
+/* Sidebar positioning adjustments for smaller heights */
+@media (max-height: 670px) {
+  .sidebarContainer {
+    transform: scale(0.95);
+    transform-origin: top left;
+  }
+}
+
+@media (max-height: 600px) {
+  .sidebarContainer {
+    transform: scale(0.9);
+  }
+}
+
+@media (max-height: 500px) {
+  .sidebarContainer {
+    transform: scale(0.85);
+  }
+}
+

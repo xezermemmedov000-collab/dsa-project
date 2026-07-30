@@ -1,0 +1,15 @@
+# User-agent: * (All search engines)
+User-agent: *
+
+# Disallowed areas
+Disallow: /admin/          # Disallow access to admin pages
+Disallow: /login/          # Disallow access to login pages
+Disallow: /private/        # Disallow access to private pages
+
+# Allowed areas
+Allow: /                   # Allow the homepage
+Allow: /program/           # Allow the program page
+Allow: /muraciet/          # Allow the muraciet page
+
+# Sitemap location
+Sitemap: https://dsafrontend-production.up.railway.app/sitemap.xml

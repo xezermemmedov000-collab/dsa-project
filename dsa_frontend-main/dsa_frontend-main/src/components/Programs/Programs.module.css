@@ -1,0 +1,85 @@
+.programItem {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.programItem:hover {
+  transform: translateY(-5px);
+}
+
+.circleContainer {
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: 3px solid transparent;
+  width: 80px;
+  height: 80px;
+}
+
+.eduCircle {
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: 3px solid transparent;
+  width: 80px;
+  height: 80px;
+}
+
+.programImage {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  z-index: 2;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.programItem:hover .circleContainer {
+  transform: scale(1.1);
+}
+
+.programItem:hover .eduCircle {
+  transform: scale(1.1);
+}
+
+.programItem:hover .programImage {
+  transform: scale(1.05);
+}
+
+.sub-main-div p {
+}
+
+@media (max-width: 768px) {
+  .circleContainer,
+  .eduCircle {
+    width: 100px;
+    height: 100px;
+    height: 70px;
+  }
+
+  .programImage {
+    width: 90px;
+    height: 90px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .circleContainer,
+  .eduCircle {
+    width: 90px;
+    height: 90px;
+  }
+
+  .programImage {
+    width: 80px;
+    height: 80px;
+  }
+}

@@ -1,0 +1,58 @@
+.modal {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh; 
+  background-color: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 100; 
+}
+
+.modal-content {
+  position: relative;
+  width: 90%;
+  max-width: 798px;
+  max-height: 80vh;
+  background: white;
+  padding: 0 16px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease-out;
+  outline: none;
+  z-index: 2;
+  overflow-y: auto;
+  margin-top: 20px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.teacher__info .fullname h4 {
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: bold;
+  padding: 16px 0;
+  color: #555;
+}
+
+.teacher__info .fullname {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.teacher__info .desc p {
+  padding: 16px 0;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+}
