@@ -257,11 +257,11 @@ if (responseData && responseData.results) {
 
   const filteredData = data.filter(
     (item) =>
-      item.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.information.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.for_who.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.certificates.toLowerCase().includes(searchTerm.toLowerCase())
+      (item.title || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.description || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.information || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.for_who || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.certificates || "").toLowerCase().includes(searchTerm.toLowerCase())
   );
 
   const currentItems = filteredData.slice(indexOfFirstItem, indexOfLastItem);
@@ -946,11 +946,11 @@ const Metinler = () => {
 
   const filteredData = data.filter(
     (item) =>
-      item.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.information.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.for_who.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.certificates.toLowerCase().includes(searchTerm.toLowerCase())
+      (item.title || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.description || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.information || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.for_who || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.certificates || "").toLowerCase().includes(searchTerm.toLowerCase())
   );
 
   const currentItems = filteredData.slice(indexOfFirstItem, indexOfLastItem);

@@ -19,6 +19,10 @@ const ProgramPage = () => {
       return toast.error(t("toast.invalid"));
     }
 
+    if (!programData) {
+      return toast.error(t("toast.error"));
+    }
+
     try {
       const response = await fetch(
         `${import.meta.env.VITE_API_URL}/emailsubscription/`,

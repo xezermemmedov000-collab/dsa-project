@@ -195,8 +195,8 @@ if (responseData && responseData.results) {
   const filteredData = data.filter(
     (item) =>
       item.session_number.toString().includes(searchTerm) ||
-      item.date.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.hour.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.date || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.hour || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
       getMetinTitle(item.metinler)
         .toLowerCase()
         .includes(searchTerm.toLowerCase())
@@ -697,8 +697,8 @@ const Sessiyalar = () => {
   const filteredData = data.filter(
     (item) =>
       item.session_number.toString().includes(searchTerm) ||
-      item.date.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.hour.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.date || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.hour || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
       getMetinTitle(item.metinler)
         .toLowerCase()
         .includes(searchTerm.toLowerCase())

@@ -128,7 +128,12 @@ const Faq = () => {
                 </AccordionSummary>
                 <AccordionDetails>
                   <Typography component="div">
-                    {item.answer.split("Akademiyamız").map((part, index) => (
+                    {(i18n.language === "az"
+                      ? item.answer
+                      : item.answer_en || item.answer || ""
+                    )
+                      .split("Akademiyamız")
+                      .map((part, index) => (
                       <p
                         key={index}
                         style={{ marginTop: index === 1 ? "24px" : 0 }}

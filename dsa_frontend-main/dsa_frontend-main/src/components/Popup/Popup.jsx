@@ -1,9 +1,9 @@
 import "./popup.css";
 import PropTypes from "prop-types";
 
-const Popup = ({ teacher, handleClose, index }) => {
+const Popup = ({ teacher, handleClose }) => {
   return (
-    <div className="modal" onClick={(e) => handleClose(index, e)}>
+    <div className="modal" onClick={handleClose}>
       <div className="modal-content" onClick={(e) => e.stopPropagation()}>
         <div className="teacher__info">
           <div className="fullname">
@@ -31,7 +31,6 @@ Popup.propTypes = {
     info: PropTypes.string.isRequired,
   }).isRequired,
   handleClose: PropTypes.func.isRequired,
-  index: PropTypes.number.isRequired,
 };
 
 export default Popup;

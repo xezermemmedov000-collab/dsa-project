@@ -37,26 +37,6 @@ const ProgramUpload = () => {
     }
   };
 
-  const validateForm = () => {
-    if (!formData.slug.trim()) {
-      toast.error("Slug tələb olunur!");
-      return false;
-    }
-    if (!formData.title.trim()) {
-      toast.error("Başlıq tələb olunur!");
-      return false;
-    }
-    if (!formData.pdf.trim()) {
-      toast.error("PDF linki tələb olunur!");
-      return false;
-    }
-    if (!/^https?:\/\/.+\.pdf$/.test(formData.pdf)) {
-      toast.error("PDF linki düzgün deyil!");
-      return false;
-    }
-    return true;
-  };
-
   const handleInputChange = (e) => {
     const { name, value } = e.target;
     setFormData({ ...formData, [name]: value });

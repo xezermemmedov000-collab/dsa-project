@@ -2,6 +2,7 @@ from django.db import models
 from django.utils import timezone
 from django.conf import settings
 from django.core.files.storage import FileSystemStorage
+from django.core.validators import FileExtensionValidator
 from storages.backends.s3boto3 import S3Boto3Storage
 import unicodedata
 import re
@@ -193,7 +194,10 @@ class EmailSubscription(models.Model):
 class ProgramPDF(models.Model):
     slug = models.SlugField(unique=True)
     title = models.CharField(max_length=255)
-    pdf = models.FileField(upload_to='program_pdfs/', storage=get_storage())
+    pdf = models.FileField(
+        upload_to='program_pdfs/', storage=get_storage(),
+        validators=[FileExtensionValidator(allowed_extensions=['pdf'])]
+    )
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
@@ -253,8 +257,14 @@ class Certificate(models.Model):
     name_en = models.CharField(max_length=255)
     image = models.ImageField(storage=get_media_storage())
     image_en = models.ImageField(storage=get_media_storage())
-    file = models.FileField(storage=get_media_storage())
-    file_en = models.FileField(storage=get_media_storage())
+    file = models.FileField(
+        storage=get_media_storage(),
+        validators=[FileExtensionValidator(allowed_extensions=['pdf'])]
+    )
+    file_en = models.FileField(
+        storage=get_media_storage(),
+        validators=[FileExtensionValidator(allowed_extensions=['pdf'])]
+    )
     date = models.CharField(max_length=100)
     date_en = models.CharField(max_length=100)
     created_at = models.DateTimeField(null=True, blank=True)

@@ -11,6 +11,7 @@ const Certificate = () => {
   const [certificateData, setCertificateData] = useState();
 
   const fetchData = async () => {
+    setLoading(true);
     try {
       const response = await fetch(
         `${import.meta.env.VITE_API_URL}/check-certificate/`,
@@ -42,7 +43,8 @@ const Certificate = () => {
 
   useEffect(() => {
     fetchData();
-  }, []);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [certificateId]);
 
   if (loading) {
     return <LoadingScreen />;

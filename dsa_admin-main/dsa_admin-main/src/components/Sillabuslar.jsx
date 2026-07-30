@@ -174,10 +174,10 @@ const Sillabuslar = () => {
 
   const filteredData = data.filter(
     (item) =>
-      item.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.label.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.information.toLowerCase().includes(searchTerm.toLowerCase())
+      (item.title || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.description || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.label || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+      (item.information || "").toLowerCase().includes(searchTerm.toLowerCase())
   );
 
   const indexOfLastItem = currentPage * itemsPerPage;

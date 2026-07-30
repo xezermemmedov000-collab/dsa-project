@@ -77,8 +77,7 @@ const RegistrationModal = ({setOpenModals}) => {
             transition: Bounce,
           });
           setFormData({
-            name: "",
-            surname: "",
+            full_name: "",
             email: "",
             phone: "",
           });

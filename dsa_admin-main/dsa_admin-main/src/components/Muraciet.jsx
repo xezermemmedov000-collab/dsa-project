@@ -160,10 +160,10 @@ const Muraciet = () => {
     return data
       .filter(
         (item) =>
-          item.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-          item.surname.toLowerCase().includes(searchTerm.toLowerCase()) ||
-          item.email.toLowerCase().includes(searchTerm.toLowerCase()) ||
-          item.phone.toLowerCase().includes(searchTerm.toLowerCase())
+          (item.name || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+          (item.surname || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+          (item.email || "").toLowerCase().includes(searchTerm.toLowerCase()) ||
+          (item.phone || "").toLowerCase().includes(searchTerm.toLowerCase())
       )
       .sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
   }, [data, searchTerm]);
